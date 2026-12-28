@@ -1,0 +1,25 @@
+---
+If:
+  PathMatch: '.*\.c$'
+CompileFlags:
+  Add: [-std=c17]
+
+---
+If:
+  PathMatch: '.*\.(cpp|cc|cxx)'
+CompileFlags:
+  Add: [-std=c++17]
+
+---
+
+CompileFlags:
+  Add:
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+    - -Wconversion
+    - -Wsign-conversion
+    - -Wdouble-promotion
+    - -Wshadow
+    - -Wswitch-enum
+    - -Werror
